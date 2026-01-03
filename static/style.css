@@ -1,0 +1,17 @@
+.High {
+    color: red;
+    font-weight: bold;
+}
+
+.Medium {
+    color: orange;
+}
+
+.Low {
+    color: green;
+}
+.overdue {
+    background-color: #ffe5e5;
+    padding: 4px;
+    border-radius: 4px;
+}
